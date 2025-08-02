@@ -122,7 +122,7 @@ const Services = () => {
                     </li>
                   ))}
                 </ul>
-                <Button variant="outline" size="sm" className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                <Button variant="outline" size="sm" className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-colors border-2 border-muted hover:border-primary">
                   Learn More
                 </Button>
               </CardContent>

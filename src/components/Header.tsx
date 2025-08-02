@@ -64,10 +64,10 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="hidden lg:flex items-center space-x-4">
-            <Button variant="outline" size="sm">
+            <Button variant="outline" size="sm" className="border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground">
               Get Quote
             </Button>
-            <Button size="sm" className="shadow-glow">
+            <Button variant="travel" size="sm">
               Book Now
             </Button>
           </div>
@@ -104,10 +104,10 @@ const Header = () => {
                 Contact
               </a>
               <div className="flex flex-col space-y-2 pt-4">
-                <Button variant="outline" size="sm">
+                <Button variant="outline" size="sm" className="border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground">
                   Get Quote
                 </Button>
-                <Button size="sm" className="shadow-glow">
+                <Button variant="travel" size="sm">
                   Book Now
                 </Button>
               </div>

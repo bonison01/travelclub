@@ -68,7 +68,7 @@ const Gallery = () => {
                 key={category.id}
                 variant={activeTab === category.id ? "default" : "outline"}
                 onClick={() => setActiveTab(category.id)}
-                className="mb-2"
+                className={`mb-2 ${activeTab === category.id ? 'shadow-lg' : 'border-2 border-muted hover:border-primary'}`}
               >
                 {category.label}
               </Button>
@@ -108,7 +108,7 @@ const Gallery = () => {
           <p className="text-muted-foreground mb-6">
             Watch our travel vlogs and get inspired for your next adventure
           </p>
-          <Button className="shadow-glow">
+          <Button className="shadow-lg bg-primary text-primary-foreground hover:bg-primary/90">
             View Travel Videos
           </Button>
         </div>
