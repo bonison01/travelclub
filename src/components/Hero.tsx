@@ -15,7 +15,7 @@ const Hero = () => {
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 py-20">
-        <div className="max-w-3xl">
+        <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
             Explore the World with{" "}
             <span className="text-accent bg-gradient-to-r from-accent to-yellow-300 bg-clip-text text-transparent">
@@ -30,7 +30,7 @@ const Hero = () => {
           </p>
 
           {/* Stats */}
-          <div className="flex flex-wrap gap-8 mb-10">
+          <div className="flex flex-wrap justify-center gap-8 mb-10">
             <div className="flex items-center gap-2 text-white">
               <Users className="h-6 w-6 text-accent" />
               <span className="text-lg font-semibold">500+ Happy Travelers</span>
@@ -46,7 +46,7 @@ const Hero = () => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row justify-center gap-4">
             <Button 
               variant="hero"
               size="lg" 
