@@ -15,7 +15,7 @@ const Index = () => {
       <Services />
       <Gallery />
       <Testimonials />
-      <About />
+      {/* <About /> */}
       <Contact />
       <Footer />
     </div>
